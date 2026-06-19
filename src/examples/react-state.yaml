@@ -1,4 +1,4 @@
-filePath: "/Users/ms/Work/akars/apps/react-state/Counter.tsx"
+filePath: /Users/ms/Work/akars/apps/react-state/Counter.tsx
 component:
   name: Counter
   type: div
@@ -16,5 +16,3 @@ component:
         value:
           - 1
           - two
-
-

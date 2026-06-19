@@ -1,0 +1,6 @@
+target/
+node_modules/
+
+# multi-document YAML files are not supported by prettier-plugin-yaml
+src/examples/multi-files.yaml
+src/examples/react-dups.yaml

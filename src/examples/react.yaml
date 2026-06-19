@@ -1,5 +1,5 @@
-filePath: "/Users/ms/Work/akars/apps/react/App.tsx"
+filePath: /Users/ms/Work/akars/apps/react/App.tsx
 component:
-  name: "App"
-  type: "div"
-  innerHTML: "Hello World!"
+  name: App
+  type: div
+  innerHTML: Hello World!

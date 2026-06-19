@@ -1,0 +1,26 @@
+{
+  "name": "akars",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,yaml,yml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,yaml,yml}\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mshamasa/akars.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mshamasa/akars/issues"
+  },
+  "homepage": "https://github.com/mshamasa/akars#readme",
+  "devDependencies": {
+    "prettier": "3.8.4",
+    "prettier-plugin-yaml": "1.2.0"
+  }
+}

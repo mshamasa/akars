@@ -1,0 +1,24 @@
+filePath: /Users/ms/Work/akars/apps/react-state/Counter.tsx
+component:
+  imports:
+    - react:
+        - useState
+        - useEffect
+    - '@cust/lib':
+        - helpers
+  name: Counter
+  type: div
+  useState:
+    - counter:
+        type: primitive
+        value: 1
+    - person:
+        type: object
+        value:
+          firstName: John
+          lastName: Smith
+    - indexes:
+        type: array
+        value:
+          - 1
+          - two
