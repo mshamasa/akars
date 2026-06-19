@@ -1,0 +1,13 @@
+---
+filePath: "/Users/ms/Work/akars/apps/react-dups/App.tsx"
+component:
+  name: "App"
+  type: "div"
+  innerHTML: "Hello World!"
+...
+---
+filePath: "/Users/ms/Work/akars/apps/react-dups/App.tsx"
+component:
+  name: "App"
+  type: "div"
+...

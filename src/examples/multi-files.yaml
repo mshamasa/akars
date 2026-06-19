@@ -1,0 +1,15 @@
+---
+filePath: "/Users/ms/Work/akars/apps/react/App.tsx"
+component:
+  name: "App"
+  type: "div"
+  innerHTML: "Hello World!"
+...
+---
+filePath: "/Users/ms/Work/akars/apps/react/Counter.tsx"
+component:
+  name: "Counter"
+  type: "div"
+  innerHTML: "Hello World!"
+  useState:
+...
