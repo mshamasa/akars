@@ -1,6 +1,5 @@
-{
-  "plugins": ["prettier-plugin-yaml"],
-  "semi": true,
-  "singleQuote": true,
-  "trailingComma": "all"
-}
+plugins:
+  - prettier-plugin-yaml
+semi: true
+singleQuote: true
+trailingComma: all

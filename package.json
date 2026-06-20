@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,yaml,yml}\"",
-    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,yaml,yml}\""
+    "format": "prettier --ignore-path .prettierignore --write \"**/*.{ts,tsx,js,jsx,yaml,yml}\"",
+    "format:check": "prettier --ignore-path .prettierignore --check \"**/*.{ts,tsx,js,jsx,yaml,yml}\""
   },
   "repository": {
     "type": "git",
